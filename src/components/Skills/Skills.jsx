@@ -11,8 +11,6 @@ const Skills = ({ label, myList, className}) => {
         setIsOpen(!isOpen);
     }
 
-    
-
     return(
         <>
             <div className={`skills ${className}`} onClick={toggleDropdown}>

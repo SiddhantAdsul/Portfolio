@@ -12,14 +12,14 @@ const Screen = () => {
         <>
             <div className="gradient-border">
                     <div className="gray-block">
-                        <div className="screen">
-                            <img src="/pexels-photo-91227.jpeg" alt="self=photo" />
+                        <div className="screen" style={{display: "flex"}}>
+                            <img src="/pexels-photo-91227.jpeg" alt="self=photo" style={{width: "100%", height: "auto"}}/>
                             <Skills className={"frontend"} label="Frontend" myList={frontEnd}/>
                             <Skills className={"backend"} label="Backend" myList={backend}/>
                             <Skills label="Database" myList={database} className={"contact"}/>
-                            <div className="search-bar">
+                            <div className="search-bar" style={{width: "100%", padding: "10px"}}>
                                 <FontAwesomeIcon icon={faCircleNotch} spin size="2x" />
-                                <p>Showing results for ambitious Fullstack Developers</p>
+                                <p style={{fontSize: "14px", color: "white"}}>Showing results for ambitious Fullstack Developers</p>
                             </div>
                         </div>
                     </div>
