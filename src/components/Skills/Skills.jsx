@@ -11,8 +11,6 @@ const Skills = ({ label, myList, className}) => {
         setIsOpen(!isOpen);
     }
 
-    
-
     return(
         <>
             <div className={`skills ${className}`} onClick={toggleDropdown}>
@@ -20,7 +18,7 @@ const Skills = ({ label, myList, className}) => {
                 <FontAwesomeIcon icon={isOpen ? faCaretUp : faCaretDown}/>
                 <ul className={isOpen ? "show" : ""}>
                     {myList.map((myList, index)=>(
-                        <li key={index}>{myList}</li>
+                        <li>{myList}</li>
                     ))}
                 </ul>
             </div>
